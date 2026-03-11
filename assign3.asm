@@ -1,6 +1,6 @@
 ; CS3140 Assignment 3
 ; File name: assign3.asm
-; Jonathan Goohs
+; [author]
 ;
 ; Program description:
 ; This program implements barebones Unix cat utility command, with a modification of functionality to copy all input from stdin to stdout and convert any lower-case letters to uppercase and vice versa.

@@ -1,7 +1,7 @@
 ; CS3140 - Assignment 4
 ; assign4.asm
 ; Raajpaal S. Gohlwar (Capt - USMC)
-; Jonathan Goohs (LT - USN)
+; [author] (LT - USN)
 ;
 ; Program Description:
 ;

@@ -1,7 +1,7 @@
 ; CS3140 - Assignment 4
 ; assign4.asm
 ; Raajpaal S. Gohlwar (Capt - USMC)
-; Jonathan Goohs (LT - USN)
+; [author] (LT - USN)
 ;
 ; Program Description:
 ;
@@ -11,7 +11,7 @@
 ; Linking Instruction: gcc -no-pie -o assign4 -m64 main.c assign4.o start.o -nostdlib -nodefaultlibs -fno-nuiltin -nostartfiles
 ; Running Instruction: ./assign4
 ;
-; Attribution: Jonathan Goohs worked on l_open, l_close partially, whilst focusing on l_atoi, l_itoa, and l_rand. 
+; Attribution: [author] worked on l_open, l_close partially, whilst focusing on l_atoi, l_itoa, and l_rand. 
 ;Raaj worked on l_strlen, l_strcmp, l_gets, l_puts, l_write, l_open, l_close, and l_exit.
 ;
 ; References: https://web.stanford.edu/class/cs107/resources/x86-64-reference.pdf

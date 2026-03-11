@@ -1,6 +1,6 @@
 
 bits 64
-;Jonathan Goohs, CS3140 Low Level Programming Assignment 2
+;[author], CS3140 Low Level Programming Assignment 2
 
 global _start
 
